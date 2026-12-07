@@ -1,10 +1,5 @@
 [gd_scene format=3 uid="uid://d2r0m25q4oxyr"]
 
-[ext_resource type="Texture2D" uid="uid://mcl3vwou10im" path="res://assets/level_Layer Comp 1.png" id="1_ktfr2"]
-[ext_resource type="Texture2D" uid="uid://bnv085xyatjil" path="res://assets/level_Layer Comp 2.png" id="2_44x8d"]
-[ext_resource type="Texture2D" uid="uid://dhg4gd2b8ygpd" path="res://assets/level_Layer Comp 3.png" id="3_ivpvi"]
-[ext_resource type="Texture2D" uid="uid://kxrx4k7i4jsy" path="res://assets/level_Layer Comp 4.png" id="4_0v1st"]
-[ext_resource type="Texture2D" uid="uid://jkwsf483s6ot" path="res://assets/level_Layer Comp 5.png" id="5_6gtgk"]
 [ext_resource type="PackedScene" uid="uid://bdkuj2vrwygv1" path="res://level/platform.tscn" id="6_44x8d"]
 [ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="7_ivpvi"]
 
@@ -16,26 +11,6 @@ position = Vector2(480, 360)
 [node name="CameraBasePosition" type="Node2D" parent="." unique_id=755069773]
 position = Vector2(480, 360)
 
-[node name="LevelLayerComp1" type="Sprite2D" parent="." unique_id=1414079602]
-position = Vector2(481, 351)
-texture = ExtResource("1_ktfr2")
-
-[node name="LevelLayerComp2" type="Sprite2D" parent="." unique_id=2059513180]
-position = Vector2(1477, 354)
-texture = ExtResource("2_44x8d")
-
-[node name="LevelLayerComp3" type="Sprite2D" parent="." unique_id=422148258]
-position = Vector2(2426, 341)
-texture = ExtResource("3_ivpvi")
-
-[node name="LevelLayerComp4" type="Sprite2D" parent="." unique_id=2052187210]
-position = Vector2(3386, 338)
-texture = ExtResource("4_0v1st")
-
-[node name="LevelLayerComp5" type="Sprite2D" parent="." unique_id=533185912]
-position = Vector2(4319, 346)
-texture = ExtResource("5_6gtgk")
-
 [node name="StaticPlatforms" type="Node2D" parent="." unique_id=91689339]
 
 [node name="Platform" parent="StaticPlatforms" unique_id=1456539745 instance=ExtResource("6_44x8d")]
@@ -45,5 +20,81 @@ scale = Vector2(3.2800007, 0.56)
 [node name="Platform2" parent="StaticPlatforms" unique_id=792127474 instance=ExtResource("6_44x8d")]
 position = Vector2(232, 391.99997)
 scale = Vector2(1.6799983, 0.56)
+
+[node name="Platform3" parent="StaticPlatforms" unique_id=1908372635 instance=ExtResource("6_44x8d")]
+position = Vector2(435, 390.99997)
+scale = Vector2(3.3600006, 0.56)
+
+[node name="Platform4" parent="StaticPlatforms" unique_id=887688324 instance=ExtResource("6_44x8d")]
+position = Vector2(641, 391)
+scale = Vector2(3.3600006, 0.56)
+
+[node name="Platform5" parent="StaticPlatforms" unique_id=549402995 instance=ExtResource("6_44x8d")]
+position = Vector2(894, 389.99997)
+scale = Vector2(4.200003, 0.56)
+
+[node name="Platform6" parent="StaticPlatforms" unique_id=93385438 instance=ExtResource("6_44x8d")]
+position = Vector2(1432, 395)
+scale = Vector2(3.2799935, 0.56)
+
+[node name="Platform7" parent="StaticPlatforms" unique_id=478558868 instance=ExtResource("6_44x8d")]
+position = Vector2(1629, 395)
+scale = Vector2(1.8800033, 0.56)
+
+[node name="Platform8" parent="StaticPlatforms" unique_id=1119398667 instance=ExtResource("6_44x8d")]
+position = Vector2(1786.9999, 359.99997)
+scale = Vector2(1.8800033, 0.56)
+
+[node name="Platform9" parent="StaticPlatforms" unique_id=1224333134 instance=ExtResource("6_44x8d")]
+position = Vector2(1922, 382)
+scale = Vector2(3.840003, 0.56)
+
+[node name="Platform10" parent="StaticPlatforms" unique_id=1350311225 instance=ExtResource("6_44x8d")]
+position = Vector2(2137, 346)
+scale = Vector2(0.96000344, 0.56)
+
+[node name="Platform11" parent="StaticPlatforms" unique_id=1971591297 instance=ExtResource("6_44x8d")]
+position = Vector2(2220, 347.00003)
+scale = Vector2(0.96000344, 0.56)
+
+[node name="Platform12" parent="StaticPlatforms" unique_id=1614632538 instance=ExtResource("6_44x8d")]
+position = Vector2(2286, 345.00003)
+scale = Vector2(1.8399839, 0.56)
+
+[node name="Platform13" parent="StaticPlatforms" unique_id=1343954204 instance=ExtResource("6_44x8d")]
+position = Vector2(2834, 379)
+scale = Vector2(5.0000033, 0.56)
+
+[node name="Platform14" parent="StaticPlatforms" unique_id=1504214223 instance=ExtResource("6_44x8d")]
+position = Vector2(3508, 286)
+scale = Vector2(1.6800034, 0.56)
+
+[node name="Platform15" parent="StaticPlatforms" unique_id=1964439029 instance=ExtResource("6_44x8d")]
+position = Vector2(3631, 287)
+scale = Vector2(0.6800034, 0.56)
+
+[node name="Platform16" parent="StaticPlatforms" unique_id=304876484 instance=ExtResource("6_44x8d")]
+position = Vector2(3710, 342)
+scale = Vector2(0.56002295, 0.56)
+
+[node name="Platform17" parent="StaticPlatforms" unique_id=1817349846 instance=ExtResource("6_44x8d")]
+position = Vector2(3798, 384)
+scale = Vector2(2.3600035, 0.56)
+
+[node name="Platform18" parent="StaticPlatforms" unique_id=1474474940 instance=ExtResource("6_44x8d")]
+position = Vector2(4248, 368)
+scale = Vector2(1.2924786, 0.56)
+
+[node name="Platform19" parent="StaticPlatforms" unique_id=2122953980 instance=ExtResource("6_44x8d")]
+position = Vector2(4324, 369)
+scale = Vector2(1.320023, 0.56)
+
+[node name="Platform20" parent="StaticPlatforms" unique_id=748410619 instance=ExtResource("6_44x8d")]
+position = Vector2(4645, 278)
+scale = Vector2(0.96000344, 0.56)
+
+[node name="Platform21" parent="StaticPlatforms" unique_id=231682583 instance=ExtResource("6_44x8d")]
+position = Vector2(4732, 386)
+scale = Vector2(1.3200035, 0.56)
 
 [node name="Player" parent="." unique_id=1473914902 instance=ExtResource("7_ivpvi")]
