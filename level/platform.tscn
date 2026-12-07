@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bdkuj2vrwygv1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8vrlf"]
+size = Vector2(40, 40)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
+
+[node name="Platform" type="StaticBody2D" unique_id=1456539745]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1293006574]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_8vrlf")
+
+[node name="Panel" type="Panel" parent="." unique_id=1147531849]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_1vivr")
