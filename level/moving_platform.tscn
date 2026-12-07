@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b1hqeb8t8vn5n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bvcax"]
+size = Vector2(40, 40)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_26epi"]
+bg_color = Color(0.5190349, 0.81103784, 0.45228964, 1)
+
+[node name="MovingPlatform" type="AnimatableBody2D" unique_id=174737444]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=94811605]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_bvcax")
+
+[node name="Panel" type="Panel" parent="." unique_id=666037407]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_26epi")

@@ -5,8 +5,9 @@
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
 bg_color = Color(0.3875504, 0.6706966, 0.9796172, 1)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vivr"]
-size = Vector2(39, 69)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ktfr2"]
+radius = 19.5
+height = 69.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1473914902]
 script = ExtResource("1_oul6g")
@@ -18,4 +19,4 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_1vivr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=606384705]
 position = Vector2(19.5, 35.5)
-shape = SubResource("RectangleShape2D_1vivr")
+shape = SubResource("CapsuleShape2D_ktfr2")

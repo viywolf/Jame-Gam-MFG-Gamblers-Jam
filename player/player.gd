@@ -8,7 +8,7 @@ const JUMP_VELOCITY = -400.0
 func _physics_process(delta: float) -> void:
 	
 	if self.global_position.y > 850:
-		self.global_position = get_viewport().get_camera_2d().global_position - Vector2(450, 360)
+		reset_player_pos()
 	
 	# Add the gravity.
 	if not is_on_floor():
@@ -25,3 +25,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+
+
+func reset_player_pos() -> void:
+	self.global_position = get_viewport().get_camera_2d().global_position - Vector2(450, 360)

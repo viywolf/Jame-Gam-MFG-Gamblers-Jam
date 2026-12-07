@@ -1,15 +1,21 @@
 [gd_scene format=3 uid="uid://d2r0m25q4oxyr"]
 
+[ext_resource type="Script" uid="uid://db7cvptrcrsp1" path="res://level/level.gd" id="1_ktfr2"]
+[ext_resource type="PackedScene" uid="uid://b1hqeb8t8vn5n" path="res://level/moving_platform.tscn" id="3_qohg2"]
+[ext_resource type="PackedScene" uid="uid://crnma06ksn6ib" path="res://level/deadly_platform.tscn" id="4_vkbyq"]
 [ext_resource type="PackedScene" uid="uid://bdkuj2vrwygv1" path="res://level/platform.tscn" id="6_44x8d"]
 [ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="7_ivpvi"]
 
 [node name="Level" type="Node2D" unique_id=2077107070]
+script = ExtResource("1_ktfr2")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=418137535]
 position = Vector2(480, 360)
 
 [node name="CameraBasePosition" type="Node2D" parent="." unique_id=755069773]
 position = Vector2(480, 360)
+
+[node name="Player" parent="." unique_id=1473914902 instance=ExtResource("7_ivpvi")]
 
 [node name="StaticPlatforms" type="Node2D" parent="." unique_id=91689339]
 
@@ -97,4 +103,78 @@ scale = Vector2(0.96000344, 0.56)
 position = Vector2(4732, 386)
 scale = Vector2(1.3200035, 0.56)
 
-[node name="Player" parent="." unique_id=1473914902 instance=ExtResource("7_ivpvi")]
+[node name="MovingPlatforms" type="Node2D" parent="." unique_id=1232533474]
+
+[node name="MovingPlatform" parent="MovingPlatforms" unique_id=174737444 instance=ExtResource("3_qohg2")]
+position = Vector2(1069, 389)
+scale = Vector2(2.3200002, 0.64)
+
+[node name="MovingPlatform2" parent="MovingPlatforms" unique_id=1834741811 instance=ExtResource("3_qohg2")]
+position = Vector2(2366, 479.00003)
+scale = Vector2(2.3200002, 0.64)
+
+[node name="MovingPlatform3" parent="MovingPlatforms" unique_id=128141360 instance=ExtResource("3_qohg2")]
+position = Vector2(2600, 480.00003)
+scale = Vector2(2.3200002, 0.64)
+
+[node name="MovingPlatform4" parent="MovingPlatforms" unique_id=846176534 instance=ExtResource("3_qohg2")]
+position = Vector2(3102, 339.00003)
+scale = Vector2(2.3200002, 0.64)
+
+[node name="MovingPlatform5" parent="MovingPlatforms" unique_id=2064311643 instance=ExtResource("3_qohg2")]
+position = Vector2(3281, 285)
+scale = Vector2(2.3200002, 0.64)
+
+[node name="MovingPlatform6" parent="MovingPlatforms" unique_id=185920011 instance=ExtResource("3_qohg2")]
+position = Vector2(3962, 332.00003)
+scale = Vector2(1.0800002, 0.64)
+
+[node name="MovingPlatform7" parent="MovingPlatforms" unique_id=2003527231 instance=ExtResource("3_qohg2")]
+position = Vector2(4037, 397)
+scale = Vector2(1.0800002, 0.64)
+
+[node name="MovingPlatform8" parent="MovingPlatforms" unique_id=511755766 instance=ExtResource("3_qohg2")]
+position = Vector2(4403, 239)
+scale = Vector2(1.0800002, 0.64)
+
+[node name="MovingPlatform9" parent="MovingPlatforms" unique_id=1958426492 instance=ExtResource("3_qohg2")]
+position = Vector2(4519, 357)
+scale = Vector2(1.0800002, 0.64)
+
+[node name="DeadlyPlatforms" type="Node2D" parent="." unique_id=1440287481]
+
+[node name="DeadlyPlatform" parent="DeadlyPlatforms" unique_id=1000231120 instance=ExtResource("4_vkbyq")]
+position = Vector2(1561, 393.99997)
+scale = Vector2(1.7199999, 0.5999975)
+
+[node name="DeadlyPlatform2" parent="DeadlyPlatforms" unique_id=652953442 instance=ExtResource("4_vkbyq")]
+position = Vector2(2258, 346)
+scale = Vector2(0.8399999, 0.5999975)
+
+[node name="DeadlyPlatform3" parent="DeadlyPlatforms" unique_id=1953511879 instance=ExtResource("4_vkbyq")]
+position = Vector2(3474, 285)
+scale = Vector2(0.8399999, 0.5999975)
+
+[node name="DeadlyPlatform4" parent="DeadlyPlatforms" unique_id=551162323 instance=ExtResource("4_vkbyq")]
+position = Vector2(3573.9998, 285)
+scale = Vector2(1.3999999, 0.5999975)
+
+[node name="DeadlyPlatform5" parent="DeadlyPlatforms" unique_id=1768468204 instance=ExtResource("4_vkbyq")]
+position = Vector2(3892, 383)
+scale = Vector2(0.63999975, 0.5999975)
+
+[node name="DeadlyPlatform6" parent="DeadlyPlatforms" unique_id=719567684 instance=ExtResource("4_vkbyq")]
+position = Vector2(4088, 230.99997)
+scale = Vector2(0.63999975, 0.5999975)
+
+[node name="DeadlyPlatform7" parent="DeadlyPlatforms" unique_id=194523254 instance=ExtResource("4_vkbyq")]
+position = Vector2(4300, 367)
+scale = Vector2(0.63999975, 0.5999975)
+
+[node name="DeadlyPlatform8" parent="DeadlyPlatforms" unique_id=1622078636 instance=ExtResource("4_vkbyq")]
+position = Vector2(4375, 368)
+scale = Vector2(0.63999975, 0.5999975)
+
+[node name="DeadlyPlatform9" parent="DeadlyPlatforms" unique_id=1112200637 instance=ExtResource("4_vkbyq")]
+position = Vector2(4785, 384)
+scale = Vector2(0.63999975, 0.5999975)

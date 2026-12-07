@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://crnma06ksn6ib"]
+
+[ext_resource type="Script" uid="uid://yaf47kycje6m" path="res://level/deadly_platform.gd" id="1_0eqr4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0eqr4"]
+bg_color = Color(0.97352296, 0.47932833, 0.45309842, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b5mhw"]
+size = Vector2(40, 40)
+
+[node name="DeadlyPlatform" type="StaticBody2D" unique_id=1000231120]
+script = ExtResource("1_0eqr4")
+
+[node name="Panel" type="Panel" parent="." unique_id=464414224]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_0eqr4")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1770981584]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=867896275]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_b5mhw")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
