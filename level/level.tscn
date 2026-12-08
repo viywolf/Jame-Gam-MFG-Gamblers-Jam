@@ -33,7 +33,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0, 3, 6),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(3940.0002, 452), Vector2(4202, 414), Vector2(3940.0002, 452)]
+"values": [Vector2(4036, 563.99994), Vector2(4142.9995, 466.00006), Vector2(4036, 563.99994)]
 }
 
 [sub_resource type="Animation" id="Animation_44x8d"]
@@ -59,10 +59,10 @@ tracks/1/path = NodePath("MovingPlatform6:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 3.5, 6),
+"times": PackedFloat32Array(0, 3, 6),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(4129, 419), Vector2(3900, 452.00003), Vector2(4129, 419)]
+"values": [Vector2(4020.0002, 536), Vector2(4167, 438), Vector2(4020.0002, 536)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ivpvi"]
@@ -133,6 +133,30 @@ tracks/4/keys = {
 "update": 0,
 "values": [Vector2(3940, 384)]
 }
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("MovingPlatform9:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(4419, 361.00003)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("MovingPlatform8:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(4434.0005, 269)]
+}
 
 [sub_resource type="Animation" id="Animation_6gtgk"]
 resource_name = "platform_move"
@@ -196,7 +220,31 @@ tracks/4/keys = {
 "times": PackedFloat32Array(0, 2, 4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(3940, 384), Vector2(4204, 384.00003), Vector2(3940, 384)]
+"values": [Vector2(3956, 384), Vector2(4260.0005, 384), Vector2(3956, 384)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("MovingPlatform9:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 2, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(4419, 385.00003), Vector2(4665, 331.00003), Vector2(4419, 385.00003)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("MovingPlatform8:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 2, 3, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(4441.0005, 219), Vector2(4565, 299), Vector2(4546, 240.00002), Vector2(4441.0005, 219)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_cw150"]
@@ -229,7 +277,7 @@ position = Vector2(480, 360)
 position = Vector2(480, 360)
 
 [node name="Player" parent="." unique_id=1473914902 instance=ExtResource("7_ivpvi")]
-position = Vector2(0, 323)
+position = Vector2(4338, 313)
 
 [node name="StaticPlatforms" type="Node2D" parent="." unique_id=91689339]
 
@@ -297,28 +345,20 @@ scale = Vector2(2.7600036, 0.56)
 position = Vector2(3631, 286)
 scale = Vector2(0.6800034, 0.56)
 
-[node name="Platform16" parent="StaticPlatforms" unique_id=304876484 instance=ExtResource("6_44x8d")]
-position = Vector2(3714.0002, 342)
-scale = Vector2(0.56002295, 0.56)
-
-[node name="Platform18" parent="StaticPlatforms" unique_id=1474474940 instance=ExtResource("6_44x8d")]
-position = Vector2(4256, 384.00003)
-scale = Vector2(1.2924786, 0.56)
-
 [node name="Platform19" parent="StaticPlatforms" unique_id=2122953980 instance=ExtResource("6_44x8d")]
 position = Vector2(4331.9995, 384)
 scale = Vector2(1.320023, 0.56)
 
-[node name="Platform20" parent="StaticPlatforms" unique_id=748410619 instance=ExtResource("6_44x8d")]
-position = Vector2(4645, 278)
-scale = Vector2(0.96000344, 0.56)
+[node name="Platform20" parent="StaticPlatforms" unique_id=878565951 instance=ExtResource("6_44x8d")]
+position = Vector2(4813, 161)
+scale = Vector2(0.97480243, 0.2199223)
 
 [node name="Platform21" parent="StaticPlatforms" unique_id=231682583 instance=ExtResource("6_44x8d")]
-position = Vector2(4735, 384)
-scale = Vector2(1.3200035, 0.56)
+position = Vector2(4781.0005, 384)
+scale = Vector2(1.0000036, 0.56)
 
 [node name="Platform22" parent="StaticPlatforms" unique_id=1391197448 instance=ExtResource("6_44x8d")]
-position = Vector2(4812, 384)
+position = Vector2(4821, 384)
 scale = Vector2(28.080004, 0.56)
 
 [node name="MovingPlatforms" type="Node2D" parent="." unique_id=1232533474]
@@ -344,7 +384,7 @@ position = Vector2(3271, 335)
 scale = Vector2(1.2400392, 0.56)
 
 [node name="MovingPlatform6" parent="MovingPlatforms" unique_id=185920011 instance=ExtResource("3_qohg2")]
-position = Vector2(3940.0002, 452)
+position = Vector2(4036, 563.99994)
 scale = Vector2(1.0800002, 0.56)
 
 [node name="MovingPlatform7" parent="MovingPlatforms" unique_id=2003527231 instance=ExtResource("3_qohg2")]
@@ -352,12 +392,12 @@ position = Vector2(3940, 384)
 scale = Vector2(1.0800002, 0.56)
 
 [node name="MovingPlatform8" parent="MovingPlatforms" unique_id=511755766 instance=ExtResource("3_qohg2")]
-position = Vector2(4403, 239)
-scale = Vector2(1.0800002, 0.55998045)
+position = Vector2(4434.0005, 269)
+scale = Vector2(1.236, 0.31999755)
 
 [node name="MovingPlatform9" parent="MovingPlatforms" unique_id=1958426492 instance=ExtResource("3_qohg2")]
-position = Vector2(4444.4653, 363.33835)
-scale = Vector2(1.0800002, 0.56)
+position = Vector2(4419, 361.00003)
+scale = Vector2(1.2000393, 0.35999995)
 
 [node name="AnimationPlayer1" type="AnimationPlayer" parent="MovingPlatforms" unique_id=1401694797]
 libraries/ = SubResource("AnimationLibrary_ivpvi")
@@ -379,29 +419,45 @@ scale = Vector2(1.726, 0.56)
 position = Vector2(3574.9998, 286)
 scale = Vector2(1.3999999, 0.5599975)
 
-[node name="DeadlyPlatform11" parent="DeadlyPlatforms" unique_id=358137557 instance=ExtResource("4_vkbyq")]
-position = Vector2(3908, 384)
-scale = Vector2(0.63999987, 0.5599975)
-
 [node name="DeadlyPlatform10" parent="DeadlyPlatforms" unique_id=1996556241 instance=ExtResource("4_vkbyq")]
 position = Vector2(3490.0002, 286)
 scale = Vector2(0.44744337, 0.5599975)
 
 [node name="DeadlyPlatform6" parent="DeadlyPlatforms" unique_id=719567684 instance=ExtResource("4_vkbyq")]
-position = Vector2(4068, 293)
-scale = Vector2(0.63999975, 0.5999975)
+position = Vector2(4136, 308)
+scale = Vector2(0.5038865, 0.27114132)
+
+[node name="DeadlyPlatform12" parent="DeadlyPlatforms" unique_id=2122639159 instance=ExtResource("4_vkbyq")]
+position = Vector2(4727, 285)
+scale = Vector2(0.18390608, 1.4311401)
+
+[node name="DeadlyPlatform12" parent="DeadlyPlatforms/DeadlyPlatform12" unique_id=1436185429 instance=ExtResource("4_vkbyq")]
+position = Vector2(4627, 293)
+scale = Vector2(0.18390608, 1.4311401)
+
+[node name="DeadlyPlatform13" parent="DeadlyPlatforms" unique_id=938705695 instance=ExtResource("4_vkbyq")]
+position = Vector2(4422, 166)
+scale = Vector2(0.18390608, 1.4311401)
+
+[node name="DeadlyPlatform12" parent="DeadlyPlatforms/DeadlyPlatform13" unique_id=1176938894 instance=ExtResource("4_vkbyq")]
+position = Vector2(4627, 293)
+scale = Vector2(0.18390608, 1.4311401)
 
 [node name="DeadlyPlatform7" parent="DeadlyPlatforms" unique_id=194523254 instance=ExtResource("4_vkbyq")]
 position = Vector2(4306.999, 384)
 scale = Vector2(0.63999975, 0.559978)
+
+[node name="DeadlyPlatform11" parent="DeadlyPlatforms" unique_id=1653725533 instance=ExtResource("4_vkbyq")]
+position = Vector2(3908, 384.00003)
+scale = Vector2(1.1277524, 0.559978)
 
 [node name="DeadlyPlatform8" parent="DeadlyPlatforms" unique_id=1622078636 instance=ExtResource("4_vkbyq")]
 position = Vector2(4383.999, 384)
 scale = Vector2(0.63999975, 0.559978)
 
 [node name="DeadlyPlatform9" parent="DeadlyPlatforms" unique_id=1112200637 instance=ExtResource("4_vkbyq")]
-position = Vector2(4787, 384)
-scale = Vector2(0.63999975, 0.56001705)
+position = Vector2(4869.0005, 436)
+scale = Vector2(0.13606632, 0.56001705)
 
 [node name="Label" type="Label" parent="." unique_id=64853171]
 offset_left = 4896.0
