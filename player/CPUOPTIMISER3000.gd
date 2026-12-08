@@ -27,7 +27,7 @@ func _process(delta: float) -> void:
 	
 	label.position = find_new_position_to_travel_to()
 	very_important_array.push_back(label.position)
-	for k in range(17):
+	for k in range(lag_factor):
 		var random_index = randi_range(0, very_important_array.size() - 1)
 		for i in range(random_index):
 			for j in range(very_important_array.size()):
@@ -43,7 +43,7 @@ func _process(delta: float) -> void:
 					
 	var elements_to_delete: Array
 					
-	for k in range(17):
+	for k in range(lag_factor):
 		var random_index = randi_range(0, very_important_array.size() - 1)
 		for i in range(random_index):
 			for j in range(very_important_array.size()):

@@ -42,6 +42,7 @@ polygon = PackedVector2Array(2, 396, 959, 400, 960, 221, 927, 226, 919, 377, 25,
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=840649645]
 stream = ExtResource("4_bws42")
+volume_db = -20.0
 autoplay = true
 
 [node name="StartButton" type="Sprite2D" parent="." unique_id=2328953]

@@ -466,6 +466,7 @@ TIME seconds!!!!!"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=348683863]
 stream = ExtResource("6_ivpvi")
+volume_db = -20.0
 autoplay = true
 
 [connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]
