@@ -8,6 +8,11 @@ var coyote_time: float = COYOTE_TIMER
 
 var jumps_left: int = 1
 
+
+func _process(delta: float) -> void:
+	do_player_customisation()
+	
+
 func _physics_process(delta: float) -> void:
 	if self.global_position.y > 850:
 		reset_player_pos()
@@ -33,3 +38,14 @@ func _physics_process(delta: float) -> void:
 
 func reset_player_pos() -> void:
 	self.global_position = get_viewport().get_camera_2d().global_position - Vector2(450, 50)
+
+
+func do_player_customisation() -> void:
+	var new_style: StyleBoxFlat = $Panel.get_theme_stylebox("panel")
+	new_style.bg_color = PlayerInfo.colour
+	$Panel.add_theme_stylebox_override("panel", new_style)
+	$Nametag.text = PlayerInfo.player_name
+	if PlayerInfo.player_name == "":
+		$Nametag.hide()
+	else:
+		$Nametag.show()

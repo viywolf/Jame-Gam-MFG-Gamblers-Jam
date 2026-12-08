@@ -259,6 +259,7 @@ script = ExtResource("1_ktfr2")
 [node name="TimerLabel" type="Label" parent="CanvasLayer" unique_id=471621732]
 offset_right = 40.0
 offset_bottom = 23.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 
 [node name="TimesUpLabel" type="Label" parent="CanvasLayer" unique_id=897062598]
 visible = false
@@ -266,6 +267,7 @@ offset_left = 438.0
 offset_top = 66.0
 offset_right = 524.0
 offset_bottom = 89.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "TIMES UP :("
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=418137535]

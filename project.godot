@@ -15,6 +15,10 @@ run/main_scene="uid://7h6nxjq8affs"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+PlayerInfo="*uid://dkpjjx0yrw1x5"
+
 [display]
 
 window/size/viewport_width=960
@@ -25,6 +29,10 @@ window/stretch/aspect="expand"
 [editor_plugins]
 
 enabled=PackedStringArray("res://.godot/scenetime/plugin.cfg", "res://addons/godot_super-wakatime/plugin.cfg")
+
+[gui]
+
+theme/custom_font="uid://dt56ryheqq7hi"
 
 [input]
 

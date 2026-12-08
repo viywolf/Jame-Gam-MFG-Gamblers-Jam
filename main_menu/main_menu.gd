@@ -8,8 +8,7 @@ func _process(_delta: float) -> void:
 	if mouse_in_start and Input.is_action_just_pressed("click"):
 		get_tree().change_scene_to_file("res://level/level.tscn")
 	if mouse_in_customise and Input.is_action_just_pressed("click"):
-		pass
-		# open cusotmdsfj afwa faw
+		$CustomiseMenu.show()
 
 
 func _on_customise_area_mouse_entered() -> void:
