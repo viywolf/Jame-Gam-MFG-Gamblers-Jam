@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d2r0m25q4oxyr"]
 
 [ext_resource type="Script" uid="uid://db7cvptrcrsp1" path="res://level/level.gd" id="1_ktfr2"]
+[ext_resource type="PackedScene" uid="uid://dpbcsdor6lenv" path="res://player/CPUOPTIMISER3000.tscn" id="2_ivpvi"]
 [ext_resource type="PackedScene" uid="uid://b1hqeb8t8vn5n" path="res://level/moving_platform.tscn" id="3_qohg2"]
 [ext_resource type="PackedScene" uid="uid://crnma06ksn6ib" path="res://level/deadly_platform.tscn" id="4_vkbyq"]
 [ext_resource type="PackedScene" uid="uid://bdkuj2vrwygv1" path="res://level/platform.tscn" id="6_44x8d"]
@@ -253,6 +254,9 @@ _data = {
 
 [node name="Level" type="Node2D" unique_id=2077107070]
 script = ExtResource("1_ktfr2")
+
+[node name="CPUOPTIMISER3000" parent="." unique_id=1252540794 instance=ExtResource("2_ivpvi")]
+position = Vector2(438, 66)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2066394980]
 

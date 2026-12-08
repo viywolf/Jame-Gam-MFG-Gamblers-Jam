@@ -25,6 +25,7 @@ func _process(_delta: float) -> void:
 	# Move camera up
 	if $Player.position.x > $Camera2D.position.x + 480 and cur_level < 6:
 		cur_level += 1
+		$CPUOPTIMISER3000.lag_stage += 1
 		$Camera2D.position.x += 960
 	if cur_level == 6:
 		win()

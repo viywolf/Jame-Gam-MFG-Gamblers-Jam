@@ -14,3 +14,6 @@ var colours: Dictionary = {
 var player_name: String = ""
 var accessory: String
 var colour: Color = colours["blue"]
+
+
+var lag_on: bool = true
