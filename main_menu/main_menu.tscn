@@ -1,13 +1,31 @@
 [gd_scene format=3 uid="uid://7h6nxjq8affs"]
 
 [ext_resource type="Script" uid="uid://oqlpa7ao3nf3" path="res://main_menu/main_menu.gd" id="1_oa53l"]
+[ext_resource type="Texture2D" uid="uid://bovcfhgixo4rc" path="res://main_menu/main menu.png" id="2_d3a7t"]
+[ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="3_3shxk"]
 
 [node name="MainMenu" type="Node2D" unique_id=721772378]
 script = ExtResource("1_oa53l")
 
+[node name="MainMenu" type="Sprite2D" parent="." unique_id=714289937]
+position = Vector2(479, 360)
+texture = ExtResource("2_d3a7t")
+
 [node name="StartButton" type="Button" parent="." unique_id=129368416]
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 451.0
+offset_top = 459.0
+offset_right = 497.0
+offset_bottom = 490.0
 text = "Start"
+
+[node name="Player" parent="." unique_id=1473914902 instance=ExtResource("3_3shxk")]
+position = Vector2(69, 283)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1627127991]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1326991349]
+polygon = PackedVector2Array(2, 396, 959, 400, 960, 221, 927, 226, 919, 375, 25, 377, 19, 229, -14, 213)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=840649645]
 
 [connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]

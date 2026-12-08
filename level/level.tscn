@@ -457,4 +457,6 @@ TIME seconds!!!!!"
 
 [node name="GameTimer" type="Timer" parent="." unique_id=37195187]
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=348683863]
+
 [connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]

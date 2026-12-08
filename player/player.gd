@@ -32,4 +32,4 @@ func _physics_process(delta: float) -> void:
 
 
 func reset_player_pos() -> void:
-	self.global_position = get_viewport().get_camera_2d().global_position - Vector2(450, 360)
+	self.global_position = get_viewport().get_camera_2d().global_position - Vector2(450, 50)
