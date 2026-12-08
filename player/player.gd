@@ -1,21 +1,25 @@
 extends CharacterBody2D
 
+const SPEED = 200.0
+const JUMP_VELOCITY = -500.0
 
-const SPEED = 300.0
-const JUMP_VELOCITY = -400.0
+const COYOTE_TIMER: float = 0.2
+var coyote_time: float = COYOTE_TIMER
 
+var jumps_left: int = 1
 
 func _physics_process(delta: float) -> void:
-	
 	if self.global_position.y > 850:
 		reset_player_pos()
 	
-	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+		coyote_time -= delta
+	else:
+		coyote_time = COYOTE_TIMER
+		jumps_left = 1
 
-	# Handle jump.
-	if Input.is_action_just_pressed("jump") and is_on_floor():
+	if Input.is_action_just_pressed("jump") and (is_on_floor() or coyote_time > 0) and jumps_left > 0:
 		velocity.y = JUMP_VELOCITY
 	
 	var direction := Input.get_axis("left", "right")
