@@ -18,6 +18,10 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
+	
+	if $GameTimer.is_stopped() == false:
+		$CanvasLayer/TimerLabel.text = str(roundf($GameTimer.time_left * 100)/100)
+	
 	# Move camera up
 	if $Player.position.x > $Camera2D.position.x + 480 and cur_level < 6:
 		cur_level += 1
@@ -32,8 +36,10 @@ func _on_game_timer_timeout() -> void:
 
 
 func win() -> void:
-	pass
+	$GameTimer.stop()
 	
 	
 func fail() -> void:
-	pass
+	$CanvasLayer/TimesUpLabel.show()
+	await get_tree().create_timer(3).timeout
+	get_tree().change_scene_to_file("res://main_menu/main_menu.tscn")

@@ -1,3 +1,13 @@
 [gd_scene format=3 uid="uid://7h6nxjq8affs"]
 
+[ext_resource type="Script" uid="uid://oqlpa7ao3nf3" path="res://main_menu/main_menu.gd" id="1_oa53l"]
+
 [node name="MainMenu" type="Node2D" unique_id=721772378]
+script = ExtResource("1_oa53l")
+
+[node name="StartButton" type="Button" parent="." unique_id=129368416]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Start"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
