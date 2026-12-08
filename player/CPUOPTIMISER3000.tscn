@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dpbcsdor6lenv"]
+
+[ext_resource type="Script" uid="uid://dkjoo6ej73sr3" path="res://player/CPUOPTIMISER3000.gd" id="1_lspen"]
+
+[node name="CPUOPTIMISER3000" type="Node2D" unique_id=1252540794]
+script = ExtResource("1_lspen")
+
+[node name="Label" type="Label" parent="." unique_id=1140449766]
+offset_right = 299.0
+offset_bottom = 23.0
+text = "Your cpu is now being optimised"

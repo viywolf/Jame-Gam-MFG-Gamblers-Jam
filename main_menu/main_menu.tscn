@@ -4,6 +4,26 @@
 [ext_resource type="Texture2D" uid="uid://bovcfhgixo4rc" path="res://main_menu/main menu.png" id="2_d3a7t"]
 [ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="3_3shxk"]
 [ext_resource type="AudioStream" uid="uid://ccgfcy3wqoj34" path="res://assets/audio/LagMainMenuTheme.mp3" id="4_bws42"]
+[ext_resource type="Texture2D" uid="uid://h7mvh3pg14u1" path="res://assets/start button.png" id="5_3f7m4"]
+[ext_resource type="Texture2D" uid="uid://brgq4jr17rxg0" path="res://assets/customize button.png" id="6_6tl50"]
+[ext_resource type="Texture2D" uid="uid://dp2qj4mek8k3e" path="res://assets/customization menu.png" id="7_t6bnd"]
+[ext_resource type="Texture2D" uid="uid://dysrqo7c35nkg" path="res://assets/accessories_Layer Comp 1.png" id="8_ia84y"]
+[ext_resource type="Script" uid="uid://d16wfbu3cta21" path="res://main_menu/customise_menu.gd" id="8_og6xe"]
+[ext_resource type="Texture2D" uid="uid://cf5fa0usbgbsx" path="res://assets/jame gam_Layer Comp 5.png" id="9_6at21"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vivr"]
+size = Vector2(350, 114)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t6bnd"]
+size = Vector2(223, 40)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
 
 [node name="MainMenu" type="Node2D" unique_id=721772378]
 script = ExtResource("1_oa53l")
@@ -12,23 +32,72 @@ script = ExtResource("1_oa53l")
 position = Vector2(479, 360)
 texture = ExtResource("2_d3a7t")
 
-[node name="StartButton" type="Button" parent="." unique_id=129368416]
-offset_left = 451.0
-offset_top = 459.0
-offset_right = 497.0
-offset_bottom = 490.0
-text = "Start"
-
 [node name="Player" parent="." unique_id=1473914902 instance=ExtResource("3_3shxk")]
 position = Vector2(69, 283)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1627127991]
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1326991349]
-polygon = PackedVector2Array(2, 396, 959, 400, 960, 221, 927, 226, 919, 375, 25, 377, 19, 229, -14, 213)
+polygon = PackedVector2Array(2, 396, 959, 400, 960, 221, 927, 226, 919, 377, 25, 377, 19, 229, -14, 213)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=840649645]
 stream = ExtResource("4_bws42")
+volume_db = -20.0
 autoplay = true
 
-[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[node name="StartButton" type="Sprite2D" parent="." unique_id=2328953]
+texture = ExtResource("5_3f7m4")
+centered = false
+
+[node name="StartArea" type="Area2D" parent="StartButton" unique_id=2003568090]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StartButton/StartArea" unique_id=1828458336]
+position = Vector2(485, 496)
+shape = SubResource("RectangleShape2D_1vivr")
+
+[node name="CustomisationButton" type="Sprite2D" parent="." unique_id=69535017]
+texture = ExtResource("6_6tl50")
+centered = false
+
+[node name="CustomiseArea" type="Area2D" parent="CustomisationButton" unique_id=227027800]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CustomisationButton/CustomiseArea" unique_id=403404531]
+position = Vector2(490.5, 602)
+shape = SubResource("RectangleShape2D_t6bnd")
+
+[node name="CustomiseMenu" type="Sprite2D" parent="." unique_id=278110017]
+visible = false
+texture = ExtResource("7_t6bnd")
+centered = false
+script = ExtResource("8_og6xe")
+
+[node name="CloseButton" type="Button" parent="CustomiseMenu" unique_id=869823295]
+offset_left = 700.0
+offset_top = 164.0
+offset_right = 773.0
+offset_bottom = 217.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_1vivr")
+text = "X"
+
+[node name="NameLineEdit" type="LineEdit" parent="CustomiseMenu" unique_id=539433239]
+offset_left = 245.0
+offset_top = 202.0
+offset_right = 423.0
+offset_bottom = 233.0
+placeholder_text = "Type Name Here"
+
+[node name="Accessory" type="Sprite2D" parent="CustomiseMenu" unique_id=1442229836]
+texture = ExtResource("8_ia84y")
+centered = false
+
+[node name="PlayerPreview" type="Sprite2D" parent="CustomiseMenu" unique_id=744408605]
+texture = ExtResource("9_6at21")
+centered = false
+
+[connection signal="mouse_entered" from="StartButton/StartArea" to="." method="_on_start_area_mouse_entered"]
+[connection signal="mouse_exited" from="StartButton/StartArea" to="." method="_on_start_area_mouse_exited"]
+[connection signal="mouse_entered" from="CustomisationButton/CustomiseArea" to="." method="_on_customise_area_mouse_entered"]
+[connection signal="mouse_exited" from="CustomisationButton/CustomiseArea" to="." method="_on_customise_area_mouse_exited"]
+[connection signal="pressed" from="CustomiseMenu/CloseButton" to="CustomiseMenu" method="_on_close_button_pressed"]
+[connection signal="text_changed" from="CustomiseMenu/NameLineEdit" to="CustomiseMenu" method="_on_name_line_edit_text_changed"]
