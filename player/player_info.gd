@@ -16,4 +16,6 @@ var accessory: String
 var colour: Color = colours["blue"]
 
 
+var music_on: bool = true
+var accessible_mode: bool = false
 var lag_on: bool = true

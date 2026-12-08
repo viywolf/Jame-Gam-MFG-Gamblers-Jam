@@ -5,6 +5,8 @@ var cur_level: int = 1
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	
+	$AudioStreamPlayer.playing = PlayerInfo.music_on
 	$GameTimer.start(60)
 	$Camera2D.position = $CameraBasePosition.position
 	
@@ -25,9 +27,10 @@ func _process(_delta: float) -> void:
 	# Move camera up
 	if $Player.position.x > $Camera2D.position.x + 480 and cur_level < 6:
 		cur_level += 1
-		$CPUOPTIMISER3000.lag_factor += 1
-		if $CPUOPTIMISER3000.lag_factor >= 16:
-			$CPUOPTIMISER3000.lag_factor = 16
+		if PlayerInfo.accessible_mode == false:
+			$CPUOPTIMISER3000.lag_factor += 1
+			if $CPUOPTIMISER3000.lag_factor >= 16:
+				$CPUOPTIMISER3000.lag_factor = 16
 		$Camera2D.position.x += 960
 	if cur_level == 6:
 		win()
