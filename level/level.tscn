@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://b1hqeb8t8vn5n" path="res://level/moving_platform.tscn" id="3_qohg2"]
 [ext_resource type="PackedScene" uid="uid://crnma06ksn6ib" path="res://level/deadly_platform.tscn" id="4_vkbyq"]
 [ext_resource type="PackedScene" uid="uid://bdkuj2vrwygv1" path="res://level/platform.tscn" id="6_44x8d"]
+[ext_resource type="AudioStream" uid="uid://dvyjb5rn48g6i" path="res://assets/audio/LagMainGameTheme.mp3" id="6_ivpvi"]
 [ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="7_ivpvi"]
 
 [sub_resource type="Animation" id="Animation_ktfr2"]
@@ -458,5 +459,7 @@ TIME seconds!!!!!"
 [node name="GameTimer" type="Timer" parent="." unique_id=37195187]
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=348683863]
+stream = ExtResource("6_ivpvi")
+autoplay = true
 
 [connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]

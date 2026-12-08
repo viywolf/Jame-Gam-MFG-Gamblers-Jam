@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://oqlpa7ao3nf3" path="res://main_menu/main_menu.gd" id="1_oa53l"]
 [ext_resource type="Texture2D" uid="uid://bovcfhgixo4rc" path="res://main_menu/main menu.png" id="2_d3a7t"]
 [ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="3_3shxk"]
+[ext_resource type="AudioStream" uid="uid://ccgfcy3wqoj34" path="res://assets/audio/LagMainMenuTheme.mp3" id="4_bws42"]
 
 [node name="MainMenu" type="Node2D" unique_id=721772378]
 script = ExtResource("1_oa53l")
@@ -27,5 +28,7 @@ position = Vector2(69, 283)
 polygon = PackedVector2Array(2, 396, 959, 400, 960, 221, 927, 226, 919, 375, 25, 377, 19, 229, -14, 213)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=840649645]
+stream = ExtResource("4_bws42")
+autoplay = true
 
 [connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
