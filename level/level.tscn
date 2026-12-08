@@ -8,7 +8,9 @@
 [ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="7_ivpvi"]
 
 [sub_resource type="Animation" id="Animation_ktfr2"]
-length = 0.001
+length = 6.0
+loop_mode = 1
+step = 0.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -16,63 +18,27 @@ tracks/0/path = NodePath("MovingPlatform:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 3, 6.000038),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(1069, 389)]
+"values": [Vector2(1052.0001, 394.99997), Vector2(1332.0001, 394.99994), Vector2(1052.0001, 394.99997)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("MovingPlatform2:position")
+tracks/1/path = NodePath("MovingPlatform6:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(2239, 476.00003)]
-}
-tracks/2/type = "value"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("MovingPlatform5:position")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(3381, 286)]
-}
-tracks/3/type = "value"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("MovingPlatform6:position")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(3914, 330)]
-}
-tracks/4/type = "value"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("MovingPlatform9:position")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(4403, 364.00003)]
+"values": [Vector2(3940.0002, 452), Vector2(4202, 414), Vector2(3940.0002, 452)]
 }
 
 [sub_resource type="Animation" id="Animation_44x8d"]
 resource_name = "platform_move"
-length = 6.0333333
+length = 6.0
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -81,58 +47,22 @@ tracks/0/path = NodePath("MovingPlatform:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 3.0333333, 6.0333333),
+"times": PackedFloat32Array(0, 3, 6),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(1069, 389), Vector2(1338, 394.00003), Vector2(1069, 389)]
+"values": [Vector2(1051.0001, 394.99994), Vector2(1331, 394.99994), Vector2(1051.0001, 394.99994)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("MovingPlatform2:position")
+tracks/1/path = NodePath("MovingPlatform6:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 3.0333333, 6.0333333),
+"times": PackedFloat32Array(0, 3.5, 6),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(2363, 468), Vector2(2507.0002, 468), Vector2(2363, 468)]
-}
-tracks/2/type = "value"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("MovingPlatform5:position")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(0, 3.0333333, 6.0333333),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": [Vector2(3381, 286), Vector2(3124, 276), Vector2(3381, 286)]
-}
-tracks/3/type = "value"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("MovingPlatform6:position")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"times": PackedFloat32Array(0, 3.0333333, 6.0666666),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": [Vector2(3914, 302.00003), Vector2(4191, 331.00003), Vector2(3914, 330)]
-}
-tracks/4/type = "value"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("MovingPlatform9:position")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"times": PackedFloat32Array(0, 3.0333333, 6.1),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": [Vector2(4403, 364.00003), Vector2(4591, 361), Vector2(4403, 364.00003)]
+"values": [Vector2(4129, 419), Vector2(3900, 452.00003), Vector2(4129, 419)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ivpvi"]
@@ -146,103 +76,127 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("MovingPlatform3:position")
+tracks/0/path = NodePath("MovingPlatform2:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(2600, 480.00003)]
+"values": [Vector2(2465.878, 446.22937)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("MovingPlatform4:position")
+tracks/1/path = NodePath("MovingPlatform3:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(3259, 332)]
+"values": [Vector2(2597.0002, 445.99994)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("MovingPlatform7:position")
+tracks/2/path = NodePath("MovingPlatform4:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(4037, 397)]
+"values": [Vector2(3218, 335.00003)]
 }
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("MovingPlatform8:position")
+tracks/3/path = NodePath("MovingPlatform5:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(4403, 239)]
+"values": [Vector2(3271, 335)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("MovingPlatform7:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3940, 384)]
 }
 
 [sub_resource type="Animation" id="Animation_6gtgk"]
 resource_name = "platform_move"
-length = 13.0
+length = 4.0
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("MovingPlatform3:position")
+tracks/0/path = NodePath("MovingPlatform2:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 6.0666666, 12.4),
+"times": PackedFloat32Array(0, 2, 4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(2600, 480.00003), Vector2(2818, 468.00003), Vector2(2600, 480.00003)]
+"values": [Vector2(2465.878, 446.22937), Vector2(2368, 346), Vector2(2465.878, 446.22937)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("MovingPlatform4:position")
+tracks/1/path = NodePath("MovingPlatform3:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 1.46, 3.0666666),
+"times": PackedFloat32Array(0, 2, 4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(3259, 332), Vector2(3036.9998, 338.00003), Vector2(3259, 332)]
+"values": [Vector2(2597.0002, 445.99994), Vector2(2736.0002, 378.99994), Vector2(2597.0002, 445.99994)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("MovingPlatform7:position")
+tracks/2/path = NodePath("MovingPlatform4:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 1.61, 3.0666666),
+"times": PackedFloat32Array(0, 2, 4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(4037, 397), Vector2(4201, 478.00003), Vector2(4037, 397)]
+"values": [Vector2(3218, 335.00003), Vector2(3037.0002, 379), Vector2(3218, 335.00003)]
 }
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("MovingPlatform8:position")
+tracks/3/path = NodePath("MovingPlatform5:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 1.56, 3.0666666),
+"times": PackedFloat32Array(0, 2, 4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(4403, 239), Vector2(4600, 237.00002), Vector2(4403, 239)]
+"values": [Vector2(3271, 335), Vector2(3438, 285.99997), Vector2(3271, 335)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("MovingPlatform7:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 2, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(3940, 384), Vector2(4204, 384.00003), Vector2(3940, 384)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_cw150"]
@@ -275,27 +229,28 @@ position = Vector2(480, 360)
 position = Vector2(480, 360)
 
 [node name="Player" parent="." unique_id=1473914902 instance=ExtResource("7_ivpvi")]
+position = Vector2(0, 323)
 
 [node name="StaticPlatforms" type="Node2D" parent="." unique_id=91689339]
 
 [node name="Platform" parent="StaticPlatforms" unique_id=1456539745 instance=ExtResource("6_44x8d")]
-position = Vector2(0, 392)
+position = Vector2(-15, 397.00006)
 scale = Vector2(3.2800007, 0.56)
 
 [node name="Platform2" parent="StaticPlatforms" unique_id=792127474 instance=ExtResource("6_44x8d")]
-position = Vector2(232, 391.99997)
+position = Vector2(216.99997, 397)
 scale = Vector2(1.6799983, 0.56)
 
 [node name="Platform3" parent="StaticPlatforms" unique_id=1908372635 instance=ExtResource("6_44x8d")]
-position = Vector2(435, 390.99997)
+position = Vector2(420, 396)
 scale = Vector2(3.3600006, 0.56)
 
 [node name="Platform4" parent="StaticPlatforms" unique_id=887688324 instance=ExtResource("6_44x8d")]
-position = Vector2(641, 391)
+position = Vector2(626, 396)
 scale = Vector2(3.3600006, 0.56)
 
 [node name="Platform5" parent="StaticPlatforms" unique_id=549402995 instance=ExtResource("6_44x8d")]
-position = Vector2(894, 389.99997)
+position = Vector2(879, 395)
 scale = Vector2(4.200003, 0.56)
 
 [node name="Platform6" parent="StaticPlatforms" unique_id=93385438 instance=ExtResource("6_44x8d")]
@@ -343,15 +298,15 @@ position = Vector2(3631, 286)
 scale = Vector2(0.6800034, 0.56)
 
 [node name="Platform16" parent="StaticPlatforms" unique_id=304876484 instance=ExtResource("6_44x8d")]
-position = Vector2(3710, 342)
+position = Vector2(3714.0002, 342)
 scale = Vector2(0.56002295, 0.56)
 
 [node name="Platform18" parent="StaticPlatforms" unique_id=1474474940 instance=ExtResource("6_44x8d")]
-position = Vector2(4248, 369)
+position = Vector2(4256, 384.00003)
 scale = Vector2(1.2924786, 0.56)
 
 [node name="Platform19" parent="StaticPlatforms" unique_id=2122953980 instance=ExtResource("6_44x8d")]
-position = Vector2(4324, 369)
+position = Vector2(4331.9995, 384)
 scale = Vector2(1.320023, 0.56)
 
 [node name="Platform20" parent="StaticPlatforms" unique_id=748410619 instance=ExtResource("6_44x8d")]
@@ -369,40 +324,40 @@ scale = Vector2(28.080004, 0.56)
 [node name="MovingPlatforms" type="Node2D" parent="." unique_id=1232533474]
 
 [node name="MovingPlatform" parent="MovingPlatforms" unique_id=174737444 instance=ExtResource("3_qohg2")]
-position = Vector2(1069, 389)
-scale = Vector2(2.3200002, 0.64)
+position = Vector2(1052.0001, 394.99997)
+scale = Vector2(2.3200002, 0.56)
 
 [node name="MovingPlatform2" parent="MovingPlatforms" unique_id=1834741811 instance=ExtResource("3_qohg2")]
-position = Vector2(2239, 476.00003)
+position = Vector2(2465.878, 446.22937)
 scale = Vector2(2.14, 0.56)
 
 [node name="MovingPlatform3" parent="MovingPlatforms" unique_id=128141360 instance=ExtResource("3_qohg2")]
-position = Vector2(2600, 480.00003)
+position = Vector2(2597.0002, 445.99994)
 scale = Vector2(2.3478885, 0.56)
 
 [node name="MovingPlatform4" parent="MovingPlatforms" unique_id=846176534 instance=ExtResource("3_qohg2")]
-position = Vector2(3259, 332)
-scale = Vector2(2.3200002, 0.64)
+position = Vector2(3218, 335.00003)
+scale = Vector2(1.2000002, 0.56)
 
 [node name="MovingPlatform5" parent="MovingPlatforms" unique_id=2064311643 instance=ExtResource("3_qohg2")]
-position = Vector2(3381, 286)
-scale = Vector2(2.3200002, 0.64)
+position = Vector2(3271, 335)
+scale = Vector2(1.2400392, 0.56)
 
 [node name="MovingPlatform6" parent="MovingPlatforms" unique_id=185920011 instance=ExtResource("3_qohg2")]
-position = Vector2(3914, 330)
-scale = Vector2(1.0800002, 0.64)
+position = Vector2(3940.0002, 452)
+scale = Vector2(1.0800002, 0.56)
 
 [node name="MovingPlatform7" parent="MovingPlatforms" unique_id=2003527231 instance=ExtResource("3_qohg2")]
-position = Vector2(4037, 397)
-scale = Vector2(1.0800002, 0.64)
+position = Vector2(3940, 384)
+scale = Vector2(1.0800002, 0.56)
 
 [node name="MovingPlatform8" parent="MovingPlatforms" unique_id=511755766 instance=ExtResource("3_qohg2")]
 position = Vector2(4403, 239)
-scale = Vector2(1.0800002, 0.64)
+scale = Vector2(1.0800002, 0.55998045)
 
 [node name="MovingPlatform9" parent="MovingPlatforms" unique_id=1958426492 instance=ExtResource("3_qohg2")]
-position = Vector2(4403, 364.00003)
-scale = Vector2(1.0800002, 0.64)
+position = Vector2(4444.4653, 363.33835)
+scale = Vector2(1.0800002, 0.56)
 
 [node name="AnimationPlayer1" type="AnimationPlayer" parent="MovingPlatforms" unique_id=1401694797]
 libraries/ = SubResource("AnimationLibrary_ivpvi")
@@ -418,7 +373,7 @@ scale = Vector2(0.8399999, 0.56001705)
 
 [node name="DeadlyPlatform3" parent="DeadlyPlatforms" unique_id=1000231120 instance=ExtResource("4_vkbyq")]
 position = Vector2(1563, 395)
-scale = Vector2(1.6823239, 0.56644535)
+scale = Vector2(1.726, 0.56)
 
 [node name="DeadlyPlatform4" parent="DeadlyPlatforms" unique_id=551162323 instance=ExtResource("4_vkbyq")]
 position = Vector2(3574.9998, 286)
@@ -433,15 +388,15 @@ position = Vector2(3490.0002, 286)
 scale = Vector2(0.44744337, 0.5599975)
 
 [node name="DeadlyPlatform6" parent="DeadlyPlatforms" unique_id=719567684 instance=ExtResource("4_vkbyq")]
-position = Vector2(4088, 230.99997)
+position = Vector2(4068, 293)
 scale = Vector2(0.63999975, 0.5999975)
 
 [node name="DeadlyPlatform7" parent="DeadlyPlatforms" unique_id=194523254 instance=ExtResource("4_vkbyq")]
-position = Vector2(4299, 369)
+position = Vector2(4306.999, 384)
 scale = Vector2(0.63999975, 0.559978)
 
 [node name="DeadlyPlatform8" parent="DeadlyPlatforms" unique_id=1622078636 instance=ExtResource("4_vkbyq")]
-position = Vector2(4376, 369)
+position = Vector2(4383.999, 384)
 scale = Vector2(0.63999975, 0.559978)
 
 [node name="DeadlyPlatform9" parent="DeadlyPlatforms" unique_id=1112200637 instance=ExtResource("4_vkbyq")]
