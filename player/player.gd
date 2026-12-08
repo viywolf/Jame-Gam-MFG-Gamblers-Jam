@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const SPEED = 200.0
-const JUMP_VELOCITY = -500.0
+const JUMP_VELOCITY = -300.0
 
 const COYOTE_TIMER: float = 0.2
 var coyote_time: float = COYOTE_TIMER
@@ -13,7 +13,7 @@ func _physics_process(delta: float) -> void:
 		reset_player_pos()
 	
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		velocity += Vector2(0, 1000) * delta
 		coyote_time -= delta
 	else:
 		coyote_time = COYOTE_TIMER
