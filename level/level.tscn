@@ -283,7 +283,7 @@ position = Vector2(480, 360)
 position = Vector2(480, 360)
 
 [node name="Player" parent="." unique_id=1473914902 instance=ExtResource("7_ivpvi")]
-position = Vector2(4338, 313)
+position = Vector2(24, 329)
 
 [node name="StaticPlatforms" type="Node2D" parent="." unique_id=91689339]
 
