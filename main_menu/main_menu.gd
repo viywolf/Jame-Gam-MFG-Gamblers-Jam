@@ -5,7 +5,7 @@ var mouse_in_customise: bool
 
 
 func _process(_delta: float) -> void:
-	if mouse_in_start and Input.is_action_just_pressed("click"):
+	if mouse_in_start and Input.is_action_just_pressed("click") and $CustomiseMenu.visible == false:
 		get_tree().change_scene_to_file("res://level/level.tscn")
 	if mouse_in_customise and Input.is_action_just_pressed("click"):
 		$CustomiseMenu.show()

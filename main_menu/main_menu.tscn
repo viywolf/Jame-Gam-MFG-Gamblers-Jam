@@ -73,6 +73,7 @@ position = Vector2(490.5, 602)
 shape = SubResource("RectangleShape2D_t6bnd")
 
 [node name="CustomiseMenu" type="Sprite2D" parent="." unique_id=278110017]
+visible = false
 texture = ExtResource("7_t6bnd")
 centered = false
 script = ExtResource("8_og6xe")
@@ -133,17 +134,10 @@ position = Vector2(173, 0)
 position = Vector2(299.5, 503.5)
 shape = SubResource("RectangleShape2D_8vrlf")
 
-[node name="BlackArea" type="Area2D" parent="CustomiseMenu/ColourAreas" unique_id=2004683053]
-position = Vector2(173, 50)
+[node name="PinkArea" type="Area2D" parent="CustomiseMenu/ColourAreas" unique_id=1096480962]
+position = Vector2(0, 50)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CustomiseMenu/ColourAreas/BlackArea" unique_id=420600803]
-position = Vector2(299.5, 503.5)
-shape = SubResource("RectangleShape2D_8vrlf")
-
-[node name="BrownArea" type="Area2D" parent="CustomiseMenu/ColourAreas" unique_id=1012692964]
-position = Vector2(115, 50)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CustomiseMenu/ColourAreas/BrownArea" unique_id=925733605]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CustomiseMenu/ColourAreas/PinkArea" unique_id=863243202]
 position = Vector2(299.5, 503.5)
 shape = SubResource("RectangleShape2D_8vrlf")
 
@@ -154,10 +148,17 @@ position = Vector2(58, 50)
 position = Vector2(299.5, 503.5)
 shape = SubResource("RectangleShape2D_8vrlf")
 
-[node name="PinkArea" type="Area2D" parent="CustomiseMenu/ColourAreas" unique_id=1096480962]
-position = Vector2(0, 50)
+[node name="BrownArea" type="Area2D" parent="CustomiseMenu/ColourAreas" unique_id=1012692964]
+position = Vector2(115, 50)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CustomiseMenu/ColourAreas/PinkArea" unique_id=863243202]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CustomiseMenu/ColourAreas/BrownArea" unique_id=925733605]
+position = Vector2(299.5, 503.5)
+shape = SubResource("RectangleShape2D_8vrlf")
+
+[node name="BlackArea" type="Area2D" parent="CustomiseMenu/ColourAreas" unique_id=2004683053]
+position = Vector2(173, 50)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CustomiseMenu/ColourAreas/BlackArea" unique_id=420600803]
 position = Vector2(299.5, 503.5)
 shape = SubResource("RectangleShape2D_8vrlf")
 
