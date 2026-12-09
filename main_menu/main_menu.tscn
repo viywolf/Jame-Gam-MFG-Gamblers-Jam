@@ -4,8 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://bovcfhgixo4rc" path="res://main_menu/main menu.png" id="2_d3a7t"]
 [ext_resource type="PackedScene" uid="uid://dsk7pb2m0isln" path="res://player/player.tscn" id="3_3shxk"]
 [ext_resource type="AudioStream" uid="uid://ccgfcy3wqoj34" path="res://assets/audio/LagMainMenuTheme.mp3" id="4_bws42"]
-[ext_resource type="Texture2D" uid="uid://h7mvh3pg14u1" path="res://assets/start button.png" id="5_3f7m4"]
-[ext_resource type="Texture2D" uid="uid://brgq4jr17rxg0" path="res://assets/customize button.png" id="6_6tl50"]
+[ext_resource type="Texture2D" uid="uid://cxbjiy0ksgmll" path="res://assets/start button.png" id="5_3f7m4"]
+[ext_resource type="Texture2D" uid="uid://xrs7fi4w7jkl" path="res://assets/customize button.png" id="6_6tl50"]
 [ext_resource type="Texture2D" uid="uid://dp2qj4mek8k3e" path="res://assets/customization menu.png" id="7_t6bnd"]
 [ext_resource type="Texture2D" uid="uid://dysrqo7c35nkg" path="res://assets/accessories_Layer Comp 1.png" id="8_ia84y"]
 [ext_resource type="Script" uid="uid://d16wfbu3cta21" path="res://main_menu/customise_menu.gd" id="8_og6xe"]
@@ -177,9 +177,29 @@ position = Vector2(709, 358)
 position = Vector2(-5.5, 21)
 shape = SubResource("RectangleShape2D_v5gy4")
 
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=293515960]
+offset_top = 659.0
+offset_right = 947.0
+offset_bottom = 711.0
+
+[node name="VolumeCheckBox" type="CheckBox" parent="VBoxContainer" unique_id=592525748]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+button_pressed = true
+text = "Music"
+
+[node name="AccessibleCheckBox" type="CheckBox" parent="VBoxContainer" unique_id=1943703251]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+text = "Accessible Mode (This removes an important game feature. Only check if you cannot play otherwise.)"
+
 [connection signal="mouse_entered" from="StartButton/StartArea" to="." method="_on_start_area_mouse_entered"]
 [connection signal="mouse_exited" from="StartButton/StartArea" to="." method="_on_start_area_mouse_exited"]
 [connection signal="mouse_entered" from="CustomisationButton/CustomiseArea" to="." method="_on_customise_area_mouse_entered"]
 [connection signal="mouse_exited" from="CustomisationButton/CustomiseArea" to="." method="_on_customise_area_mouse_exited"]
 [connection signal="pressed" from="CustomiseMenu/CloseButton" to="CustomiseMenu" method="_on_close_button_pressed"]
 [connection signal="text_changed" from="CustomiseMenu/NameLineEdit" to="CustomiseMenu" method="_on_name_line_edit_text_changed"]
+[connection signal="toggled" from="VBoxContainer/VolumeCheckBox" to="." method="_on_volume_check_box_toggled"]
+[connection signal="toggled" from="VBoxContainer/AccessibleCheckBox" to="." method="_on_accessible_check_box_toggled"]
