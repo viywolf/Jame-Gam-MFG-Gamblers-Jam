@@ -9,7 +9,8 @@ func _process(_delta: float) -> void:
 		get_tree().change_scene_to_file("res://level/level.tscn")
 	if mouse_in_customise and Input.is_action_just_pressed("click"):
 		$CustomiseMenu.show()
-	$AudioStreamPlayer.playing = PlayerInfo.music_on
+	if PlayerInfo.music_on != $AudioStreamPlayer.playing:
+		$AudioStreamPlayer.playing = PlayerInfo.music_on
 
 
 func _on_customise_area_mouse_entered() -> void:

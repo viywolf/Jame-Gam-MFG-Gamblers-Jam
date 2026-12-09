@@ -36,7 +36,7 @@ func _ready() -> void:
 	$ArrowAreas/RightArea.mouse_exited.connect(update_mouse_in_arrow.bind(false, 1))
 
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("click"):
 		for i in range(mouse_in_colour.size()):
 			if mouse_in_colour[i] == true:
