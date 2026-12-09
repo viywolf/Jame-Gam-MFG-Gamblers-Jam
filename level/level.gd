@@ -29,8 +29,6 @@ func _process(_delta: float) -> void:
 		cur_level += 1
 		if PlayerInfo.accessible_mode == false:
 			$CPUOPTIMISER3000.lag_factor += 1
-			if $CPUOPTIMISER3000.lag_factor >= 16:
-				$CPUOPTIMISER3000.lag_factor = 16
 		$Camera2D.position.x += 960
 	if cur_level == 6:
 		win()
@@ -43,6 +41,18 @@ func _on_game_timer_timeout() -> void:
 
 func win() -> void:
 	$GameTimer.stop()
+	$WinLabel.text = "You completed the game in" + str(60 - roundf($GameTimer.time_left * 100)/100) + "seconds!!!!!"
+	await get_tree().create_timer(3).timeout
+	$CPUOPTIMISER3000.lag_factor += 1
+	await get_tree().create_timer(3).timeout
+	$CPUOPTIMISER3000.lag_factor += 1
+	await get_tree().create_timer(3).timeout
+	$CPUOPTIMISER3000.lag_factor += 1
+	await get_tree().create_timer(3).timeout
+	$CPUOPTIMISER3000.lag_factor += 1
+	await get_tree().create_timer(3).timeout
+	$CPUOPTIMISER3000.lag_factor += 1
+	$WinLabel.text = "Woah you have a good device"
 	
 	
 func fail() -> void:
