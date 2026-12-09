@@ -49,3 +49,8 @@ func do_player_customisation() -> void:
 		$Nametag.hide()
 	else:
 		$Nametag.show()
+		
+	if PlayerInfo.accessory != "":
+		$Accessory.texture = load(PlayerInfo.accessory)
+	else:
+		$Accessory.texture = null

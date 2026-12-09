@@ -7,7 +7,12 @@ var very_important_array: Array
 
 var array_that_keeps_track_of_pixels_on_the_screen_so_the_label_doesnt_go_to_the_same_pixel_twice: Array[Vector2]
 
-var lag_factor: int = 11
+var lag_factor: int = 0
+
+
+func _ready() -> void:
+	if PlayerInfo.accessible_mode == false:
+		lag_factor = 11
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
