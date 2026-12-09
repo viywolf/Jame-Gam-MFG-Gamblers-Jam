@@ -21,6 +21,8 @@ position = Vector2(20, 35)
 shape = SubResource("RectangleShape2D_44x8d")
 
 [node name="Accessory" type="Sprite2D" parent="." unique_id=125952942]
+position = Vector2(-24, -10)
+scale = Vector2(0.5, 0.5)
 
 [node name="Nametag" type="Label" parent="." unique_id=510156140]
 custom_maximum_size = Vector2(100, -1)
@@ -30,4 +32,5 @@ offset_right = 70.0
 offset_bottom = -9.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Name there"
+horizontal_alignment = 1
 autowrap_mode = 1
