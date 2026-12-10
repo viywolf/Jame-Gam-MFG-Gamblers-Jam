@@ -40,8 +40,9 @@ func _on_game_timer_timeout() -> void:
 
 
 func win() -> void:
+	cur_level = 10
+	$WinLabel.text = "You completed the game in " + str(60.0 - roundf($GameTimer.time_left * 100)/100) + " seconds!!!!!"
 	$GameTimer.stop()
-	$WinLabel.text = "You completed the game in" + str(60 - roundf($GameTimer.time_left * 100)/100) + "seconds!!!!!"
 	await get_tree().create_timer(3).timeout
 	$CPUOPTIMISER3000.lag_factor += 1
 	await get_tree().create_timer(3).timeout
@@ -53,7 +54,9 @@ func win() -> void:
 	await get_tree().create_timer(3).timeout
 	$CPUOPTIMISER3000.lag_factor += 1
 	$WinLabel.text = "Woah you have a good device"
-	
+	$OtherLabel.text = "Goodbye for real though"
+	await get_tree().create_timer(2).timeout
+	$CPUOPTIMISER3000.lag_factor += 500
 	
 func fail() -> void:
 	$CanvasLayer/TimesUpLabel.show()

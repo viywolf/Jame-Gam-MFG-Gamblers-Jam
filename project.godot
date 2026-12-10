@@ -13,6 +13,7 @@ config_version=5
 config/name="Jame-Gam-MFG-Gamblers-Jam"
 run/main_scene="uid://7h6nxjq8affs"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/image="uid://c28rmxaun6pvv"
 config/icon="res://icon.svg"
 
 [autoload]
