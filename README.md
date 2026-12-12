@@ -15,3 +15,5 @@ This game was made in Godot with GDScript. Music was made in Beepbox.
 clov3r_leaf: Music, level design, art
 
 viywolf: Programming
+
+Font is VCR ODS Mono.
